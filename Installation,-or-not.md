@@ -4,5 +4,4 @@ do understand though that our users may not want to trust us, in which case you�
 wanting to run your own instance. You can start off by priming with our database--we expose
 a read-only replica of the PostgreSQL database which we also expose. You may verify this
 backup using the method described in the ‘verification’ section, below.
-The installation instructions are in the [README.md](https://github.com/aeternity/aepp-middleware/blob/develop/README.md) file on the Github repository for the
-project.
+The installation instructions can be found [here](https://github.com/aeternity/aepp-middleware/blob/develop/README.md#install-your-own).
